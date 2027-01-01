@@ -2,13 +2,14 @@
 
 # W I R L Y Y
 
+`RUST · PYTHON · SYSTEMS ENGINEERING`
+
 </div>
 
-<img align="right" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="80" alt="cat" />
+<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/1x1.png" width="95" height="1" alt="" />
+<img align="right" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="95" alt="cat" />
 
 <div align="center">
-
-`RUST · PYTHON · SYSTEMS ENGINEERING`
 
 [![GitHub](https://img.shields.io/badge/GitHub-ffffff?style=flat-square&logo=github&logoColor=000000&labelColor=000000)](https://github.com/wirlyyx)
 [![YouTube](https://img.shields.io/badge/YouTube-ffffff?style=flat-square&logo=youtube&logoColor=000000&labelColor=000000)](https://www.youtube.com/@w1rlyy)
