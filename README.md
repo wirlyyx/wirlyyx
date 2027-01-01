@@ -1,3 +1,5 @@
+<div align="center">
+
 # W I R L Y Y
 
 `RUST · PYTHON · SYSTEMS ENGINEERING`
@@ -5,6 +7,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ffffff?style=flat-square&logo=github&logoColor=000000&labelColor=000000)](https://github.com/wirlyyx)
 [![YouTube](https://img.shields.io/badge/YouTube-ffffff?style=flat-square&logo=youtube&logoColor=000000&labelColor=000000)](https://www.youtube.com/@w1rlyy)
 [![Discord](https://img.shields.io/badge/Discord-ffffff?style=flat-square&logo=discord&logoColor=000000&labelColor=000000)](https://discord.com/invite/34eM8xvxGS)
+
+</div>
 
 ---
 
@@ -14,7 +18,9 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" align="right" style="margin-left: 15px;" alt="cat" />
+<div align="center">
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" alt="sitting cat" />
+</div>
 
 Разработка высокопроизводительных системных решений и инструментов автоматизации. Специализация на оптимизации приложений и создании профессионального инструментария.
 
@@ -22,8 +28,6 @@
 ◈ **Разработка инструментов** — создание утилит и фреймворков для автоматизации<br>
 ◈ **Технический контент** — документация и образовательные материалы<br>
 ◈ **Моддинг** — разработка модификаций и расширение функциональности
-
-<div style="clear: both;"></div>
 
 ---
 
@@ -35,7 +39,7 @@
 
 ---
 
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-walk.gif" width="100" align="left" style="margin-right: 15px;" alt="cat" />
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="100" align="left" style="margin-right: 15px;" alt="sleeping cat" />
 
 <table>
 <tr>
