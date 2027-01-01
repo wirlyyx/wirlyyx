@@ -1,8 +1,9 @@
-<p align="right">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzJ4Z3k4bW56OGw4Z3k4bW56OGw4Z3k4bW56OGw4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="120" alt="pixel cat" />
-</p>
-
-<div align="center">
+<table width="100%">
+<tr>
+<td width="15%">
+  <img src="https://media.giphy.com/media/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="100" alt="cat" />
+</td>
+<td width="70%" align="center">
 
 # W I R L Y Y
 
@@ -12,7 +13,12 @@
 [![YouTube](https://img.shields.io/badge/YouTube-ffffff?style=flat-square&logo=youtube&logoColor=000000&labelColor=000000)](https://www.youtube.com/@w1rlyy)
 [![Discord](https://img.shields.io/badge/Discord-ffffff?style=flat-square&logo=discord&logoColor=000000&labelColor=000000)](https://discord.com/invite/34eM8xvxGS)
 
-</div>
+</td>
+<td width="15%" align="right">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" alt="cat" />
+</td>
+</tr>
+</table>
 
 ---
 
@@ -81,12 +87,18 @@
 
 ---
 
-<p align="left">
-  <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" width="120" alt="pixel cat" />
-</p>
-
-<div align="center">
+<table width="100%">
+<tr>
+<td width="15%">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" alt="cat" />
+</td>
+<td width="70%" align="center">
 
 `© WIRLYY · ALL SYSTEMS OPERATIONAL`
 
-</div>
+</td>
+<td width="15%" align="right">
+  <img src="https://media.giphy.com/media/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="100" alt="cat" />
+</td>
+</tr>
+</table>
