@@ -40,8 +40,8 @@
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" />
-</div>
+
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" />
 
 <table>
 <tr>
@@ -71,3 +71,5 @@
 </td>
 </tr>
 </table>
+
+</div>
