@@ -10,7 +10,7 @@
 
 </div>
 
----
+<hr>
 
 <div align="center">
 
@@ -18,7 +18,7 @@
 
 </div>
 
----
+<hr>
 
 <img align="right" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" alt="cat" />
 
@@ -29,9 +29,11 @@
 ◈ **Технический контент** — документация и образовательные материалы<br>
 ◈ **Моддинг** — разработка модификаций и расширение функциональности
 
----
+<br clear="both"/>
 
-<img align="left" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="48" alt="cat" />
+<hr>
+
+<img align="left" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="60" alt="cat" />
 
 <div align="center">
 
@@ -39,7 +41,9 @@
 
 </div>
 
----
+<br clear="both"/>
+
+<hr>
 
 <table>
 <tr>
@@ -69,3 +73,5 @@
 </td>
 </tr>
 </table>
+
+<hr>
