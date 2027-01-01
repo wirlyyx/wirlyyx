@@ -39,8 +39,8 @@
 
 ---
 
-<div align="right">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<div align="center">
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" />
 </div>
 
 <table>
