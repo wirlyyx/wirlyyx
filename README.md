@@ -43,7 +43,7 @@
 <tr>
 <td align="center" width="33%">
 
-**[ExH](https://github.com/wirlyyx/ExH-Fortnite-Textures)**
+**[ExH](https://github.com/wirlyyx/ExH-Fortnite-Textures)**<br>
 Инструмент для работы с графическими ресурсами
 
 `◉ АКТИВЕН`
@@ -51,7 +51,7 @@
 </td>
 <td align="center" width="33%">
 
-**ExB Private**
+**ExB Private**<br>
 Закрытая разработка
 
 `◌ ПРИВАТНЫЙ`
@@ -59,7 +59,8 @@
 </td>
 <td align="center" width="33%">
 
-**Проект 3**
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" /><br>
+**Проект 3**<br>
 Описание проекта
 
 `◉ СТАТУС`
@@ -67,9 +68,3 @@
 </td>
 </tr>
 </table>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="90" alt="cat" />
-
-</div>
