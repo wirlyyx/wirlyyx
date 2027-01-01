@@ -1,10 +1,3 @@
-<table width="100%">
-<tr>
-<td width="15%">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" alt="cat" />
-</td>
-<td width="70%" align="center">
-
 # W I R L Y Y
 
 `RUST · PYTHON · SYSTEMS ENGINEERING`
@@ -12,13 +5,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ffffff?style=flat-square&logo=github&logoColor=000000&labelColor=000000)](https://github.com/wirlyyx)
 [![YouTube](https://img.shields.io/badge/YouTube-ffffff?style=flat-square&logo=youtube&logoColor=000000&labelColor=000000)](https://www.youtube.com/@w1rlyy)
 [![Discord](https://img.shields.io/badge/Discord-ffffff?style=flat-square&logo=discord&logoColor=000000&labelColor=000000)](https://discord.com/invite/34eM8xvxGS)
-
-</td>
-<td width="15%" align="right">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-walk.gif" width="100" alt="cat" />
-</td>
-</tr>
-</table>
 
 ---
 
@@ -28,12 +14,16 @@
 
 </div>
 
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" align="right" style="margin-left: 15px;" alt="cat" />
+
 Разработка высокопроизводительных системных решений и инструментов автоматизации. Специализация на оптимизации приложений и создании профессионального инструментария.
 
 ◈ **Оптимизация производительности** — анализ и улучшение эффективности приложений<br>
 ◈ **Разработка инструментов** — создание утилит и фреймворков для автоматизации<br>
 ◈ **Технический контент** — документация и образовательные материалы<br>
 ◈ **Моддинг** — разработка модификаций и расширение функциональности
+
+<div style="clear: both;"></div>
 
 ---
 
@@ -44,6 +34,8 @@
 </div>
 
 ---
+
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-walk.gif" width="100" align="left" style="margin-right: 15px;" alt="cat" />
 
 <table>
 <tr>
@@ -74,6 +66,8 @@
 </tr>
 </table>
 
+<div style="clear: both;"></div>
+
 ---
 
 <div align="center">
@@ -87,18 +81,10 @@
 
 ---
 
-<table width="100%">
-<tr>
-<td width="15%">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="100" alt="cat" />
-</td>
-<td width="70%" align="center">
+<div align="center">
 
 `© WIRLYY · ALL SYSTEMS OPERATIONAL`
 
-</td>
-<td width="15%" align="right">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" alt="cat" />
-</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="120" alt="sleeping cat" />
+
+</div>
