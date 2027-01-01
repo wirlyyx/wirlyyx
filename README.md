@@ -20,7 +20,9 @@
 
 ---
 
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" align="right" alt="sitting cat" />
+<table width="100%">
+<tr>
+<td width="82%" valign="top">
 
 Разработка высокопроизводительных системных решений и инструментов автоматизации. Специализация на оптимизации приложений и создании профессионального инструментария.
 
@@ -29,7 +31,14 @@
 ◈ **Технический контент** — документация и образовательные материалы<br>
 ◈ **Моддинг** — разработка модификаций и расширение функциональности
 
-<div style="clear: both;"></div>
+</td>
+<td width="18%" align="right" valign="top">
+
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" alt="cat" />
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -41,7 +50,14 @@
 
 ---
 
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="110" align="left" alt="sleeping cat" />
+<table width="100%">
+<tr>
+<td width="18%" valign="middle">
+
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="110" alt="cat" />
+
+</td>
+<td width="82%">
 
 <table>
 <tr>
@@ -72,7 +88,9 @@
 </tr>
 </table>
 
-<div style="clear: both;"></div>
+</td>
+</tr>
+</table>
 
 ---
 
