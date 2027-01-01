@@ -10,7 +10,7 @@
 
 </div>
 
-<hr>
+---
 
 <div align="center">
 
@@ -18,7 +18,7 @@
 
 </div>
 
-<hr>
+---
 
 <img align="right" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" alt="cat" />
 
@@ -31,9 +31,9 @@
 
 <br clear="both"/>
 
-<hr>
+---
 
-<img align="left" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="60" alt="cat" />
+<img align="left" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="48" alt="cat" />
 
 <div align="center">
 
@@ -41,9 +41,7 @@
 
 </div>
 
-<br clear="both"/>
-
-<hr>
+---
 
 <table>
 <tr>
@@ -73,5 +71,3 @@
 </td>
 </tr>
 </table>
-
-<hr>
