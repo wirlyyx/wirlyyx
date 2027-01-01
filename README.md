@@ -8,14 +8,10 @@
 [![YouTube](https://img.shields.io/badge/YouTube-ffffff?style=flat-square&logo=youtube&logoColor=000000&labelColor=000000)](https://www.youtube.com/@w1rlyy)
 [![Discord](https://img.shields.io/badge/Discord-ffffff?style=flat-square&logo=discord&logoColor=000000&labelColor=000000)](https://discord.com/invite/34eM8xvxGS)
 
-<br><br>
-
-![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&lines=SYSTEMS+ENGINEERING;RUST+%26+PYTHON+DEVELOPMENT;PERFORMANCE+OPTIMIZATION;MODDING+TOOLING)
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&height=30&lines=SYSTEMS+ENGINEERING;RUST+%26+PYTHON+DEVELOPMENT;PERFORMANCE+OPTIMIZATION;MODDING+TOOLING" alt="Typing" />
 </div>
-
 <div align="right">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="90" alt="cat" />
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="80" alt="cat" />
 </div>
 
 ---
