@@ -18,9 +18,9 @@
 
 </div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" alt="sitting cat" />
-</div>
+---
+
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" align="right" alt="sitting cat" />
 
 Разработка высокопроизводительных системных решений и инструментов автоматизации. Специализация на оптимизации приложений и создании профессионального инструментария.
 
@@ -28,6 +28,8 @@
 ◈ **Разработка инструментов** — создание утилит и фреймворков для автоматизации<br>
 ◈ **Технический контент** — документация и образовательные материалы<br>
 ◈ **Моддинг** — разработка модификаций и расширение функциональности
+
+<div style="clear: both;"></div>
 
 ---
 
@@ -39,7 +41,7 @@
 
 ---
 
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="100" align="left" style="margin-right: 15px;" alt="sleeping cat" />
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="110" align="left" alt="sleeping cat" />
 
 <table>
 <tr>
@@ -88,7 +90,5 @@
 <div align="center">
 
 `© WIRLYY · ALL SYSTEMS OPERATIONAL`
-
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="120" alt="sleeping cat" />
 
 </div>
