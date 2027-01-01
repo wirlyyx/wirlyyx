@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="90" alt="cat" />
-
 # W I R L Y Y
 
 `RUST · PYTHON · SYSTEMS ENGINEERING`
@@ -10,14 +8,14 @@
 [![YouTube](https://img.shields.io/badge/YouTube-ffffff?style=flat-square&logo=youtube&logoColor=000000&labelColor=000000)](https://www.youtube.com/@w1rlyy)
 [![Discord](https://img.shields.io/badge/Discord-ffffff?style=flat-square&logo=discord&logoColor=000000&labelColor=000000)](https://discord.com/invite/34eM8xvxGS)
 
-</div>
-
----
-
-<div align="center">
+<br><br>
 
 ![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&lines=SYSTEMS+ENGINEERING;RUST+%26+PYTHON+DEVELOPMENT;PERFORMANCE+OPTIMIZATION;MODDING+TOOLING)
 
+</div>
+
+<div align="right">
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="90" alt="cat" />
 </div>
 
 ---
@@ -63,10 +61,10 @@
 </td>
 <td align="center" width="33%">
 
-**Проект 3**<br>
-Описание проекта
+**ExB Free**<br>
+Публичная версия инструмента
 
-`◉ СТАТУС`
+`◎ В РАЗРАБОТКЕ`
 
 </td>
 </tr>
