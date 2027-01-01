@@ -1,7 +1,3 @@
-<p align="left">
-  <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" width="90" alt="pixel cat" />
-</p>
-
 <p align="right">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzJ4Z3k4bW56OGw4Z3k4bW56OGw4Z3k4bW56OGw4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="120" alt="pixel cat" />
 </p>
@@ -25,8 +21,6 @@
 ![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&lines=SYSTEMS+ENGINEERING;RUST+%26+PYTHON+DEVELOPMENT;PERFORMANCE+OPTIMIZATION;MODDING+TOOLING)
 
 </div>
-
----
 
 Разработка высокопроизводительных системных решений и инструментов автоматизации. Специализация на оптимизации приложений и создании профессионального инструментария.
 
@@ -88,11 +82,7 @@
 ---
 
 <p align="left">
-  <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" width="100" alt="pixel cat" />
-</p>
-
-<p align="right">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzJ4Z3k4bW56OGw4Z3k4bW56OGw4Z3k4bW56OGw4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="100" alt="pixel cat" />
+  <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" width="120" alt="pixel cat" />
 </p>
 
 <div align="center">
