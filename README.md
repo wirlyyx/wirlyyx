@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="90" alt="cat" />
+
 # W I R L Y Y
 
 `RUST · PYTHON · SYSTEMS ENGINEERING`
@@ -20,8 +22,6 @@
 
 ---
 
-<img align="right" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" alt="cat" />
-
 Разработка высокопроизводительных системных решений и инструментов автоматизации. Специализация на оптимизации приложений и создании профессионального инструментария.
 
 ◈ **Оптимизация производительности** — анализ и улучшение эффективности приложений<br>
@@ -29,11 +29,7 @@
 ◈ **Технический контент** — документация и образовательные материалы<br>
 ◈ **Моддинг** — разработка модификаций и расширение функциональности
 
-<br clear="both"/>
-
 ---
-
-<img align="left" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="48" alt="cat" />
 
 <div align="center">
 
@@ -71,3 +67,9 @@
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="90" alt="cat" />
+
+</div>
