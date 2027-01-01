@@ -1,7 +1,7 @@
 <table width="100%">
 <tr>
 <td width="15%">
-  <img src="https://media.giphy.com/media/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="100" alt="cat" />
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" alt="cat" />
 </td>
 <td width="70%" align="center">
 
@@ -15,7 +15,7 @@
 
 </td>
 <td width="15%" align="right">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" alt="cat" />
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-walk.gif" width="100" alt="cat" />
 </td>
 </tr>
 </table>
@@ -90,7 +90,7 @@
 <table width="100%">
 <tr>
 <td width="15%">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" alt="cat" />
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="100" alt="cat" />
 </td>
 <td width="70%" align="center">
 
@@ -98,7 +98,7 @@
 
 </td>
 <td width="15%" align="right">
-  <img src="https://media.giphy.com/media/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="100" alt="cat" />
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="100" alt="cat" />
 </td>
 </tr>
 </table>
