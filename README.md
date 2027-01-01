@@ -6,7 +6,7 @@
 
 </div>
 
-<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/1x1.png" width="95" height="1" alt="" />
+<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/1x1.png" width="95" height="95" alt="" />
 <img align="right" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="95" alt="cat" />
 
 <div align="center">
