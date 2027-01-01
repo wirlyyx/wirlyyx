@@ -39,6 +39,10 @@
 
 ---
 
+<div align="right">
+  <img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</div>
+
 <table>
 <tr>
 <td align="center" width="33%">
@@ -59,7 +63,6 @@
 </td>
 <td align="center" width="33%">
 
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="80" alt="cat" /><br>
 **Проект 3**<br>
 Описание проекта
 
