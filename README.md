@@ -20,9 +20,7 @@
 
 ---
 
-<table width="100%">
-<tr>
-<td width="82%" valign="top">
+<img align="right" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" alt="cat" />
 
 Разработка высокопроизводительных системных решений и инструментов автоматизации. Специализация на оптимизации приложений и создании профессионального инструментария.
 
@@ -31,16 +29,9 @@
 ◈ **Технический контент** — документация и образовательные материалы<br>
 ◈ **Моддинг** — разработка модификаций и расширение функциональности
 
-</td>
-<td width="18%" align="right" valign="top">
-
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sit.gif" width="110" alt="cat" />
-
-</td>
-</tr>
-</table>
-
 ---
+
+<img align="left" src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="48" alt="cat" />
 
 <div align="center">
 
@@ -49,15 +40,6 @@
 </div>
 
 ---
-
-<table width="100%">
-<tr>
-<td width="18%" valign="middle">
-
-<img src="https://raw.githubusercontent.com/wirlyyx/cats/main/pixel-cat-sleep.gif" width="110" alt="cat" />
-
-</td>
-<td width="82%">
 
 <table>
 <tr>
@@ -79,34 +61,11 @@
 </td>
 <td align="center" width="33%">
 
-**ExB Free**
-Публичная версия инструмента
+**Проект 3**
+Описание проекта
 
-`◎ В РАЗРАБОТКЕ`
-
-</td>
-</tr>
-</table>
+`◉ СТАТУС`
 
 </td>
 </tr>
 </table>
-
----
-
-<div align="center">
-
-![Rust](https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=ffffff)
-![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=ffffff)
-![Modding](https://img.shields.io/badge/MODDING-000000?style=for-the-badge&logo=unity&logoColor=ffffff)
-![Optimization](https://img.shields.io/badge/OPTIMIZATION-000000?style=for-the-badge&logo=fastify&logoColor=ffffff)
-
-</div>
-
----
-
-<div align="center">
-
-`© WIRLYY · ALL SYSTEMS OPERATIONAL`
-
-</div>
